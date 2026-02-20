@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lode Runner</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div class="title-block">
+          <p class="eyebrow">Classic Arcade</p>
+          <h1>Lode Runner</h1>
+          <p class="subtitle">Quarry Escape Campaign</p>
+        </div>
+        <div class="hud">
+          <p><span class="label">Score</span><span class="value" data-score>0</span></p>
+          <p><span class="label">Gold Left</span><span class="value" data-gold>0</span></p>
+          <p><span class="label">Lives</span><span class="value" data-lives>3</span></p>
+          <p><span class="label">Level</span><span class="value" data-level>1/3</span></p>
+          <p><span class="label">Enemies</span><span class="value" data-enemies>0</span></p>
+          <p><span class="label">Status</span><span class="value" data-status>Collect Gold</span></p>
+        </div>
+      </header>
+
+      <section class="stage-frame">
+        <canvas data-canvas aria-label="Lode Runner board"></canvas>
+      </section>
+
+      <section class="controls">
+        <div class="dpad">
+          <button data-input="up" aria-label="Up">Up</button>
+          <button data-input="left" aria-label="Left">Left</button>
+          <button data-input="down" aria-label="Down">Down</button>
+          <button data-input="right" aria-label="Right">Right</button>
+        </div>
+        <div class="actions">
+          <button data-input="dig-left">Dig Left (Z)</button>
+          <button data-input="dig-right">Dig Right (X)</button>
+          <button data-action="restart">Restart Campaign (R)</button>
+          <button data-action="audio">Music: On (M)</button>
+        </div>
+      </section>
+
+      <p class="hint">Move with Arrow keys/WASD. Dig with Z/X. Press Down on rope to drop. Press M to toggle music.</p>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
